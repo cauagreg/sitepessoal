@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato — Cauã Gregório</title>
+    <meta name="description" content="Formas de contato com Cauã Gregório: e-mail, telefone e redes sociais.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">cauã<span class="accent">.</span>gregório</a>
+            <nav class="site-nav" id="site-nav">
+                <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">menu</button>
+                <ul>
+                    <li><a href="index.html">início</a></li>
+                    <li><a href="curriculo.html">currículo</a></li>
+                    <li><a href="projetos.html">projetos</a></li>
+                    <li><a href="contato.html" aria-current="page">contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <p class="eyebrow">contato</p>
+                <h1>Vamos conversar</h1>
+                <p>Estas são as melhores formas de falar comigo.</p>
+            </div>
+
+            <div class="section">
+                <h2>Meios diretos</h2>
+                <dl class="contact-list">
+                    <div>
+                        <dt>e-mail</dt>
+                        <dd><a href="mailto:cauamarcossilvagregorio61@gmail.com">cauamarcossilvagregorio61@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>telefone</dt>
+                        <dd><a href="tel:+5531987199575">(31) 98719-9575</a></dd>
+                    </div>
+                    <div>
+                        <dt>endereço</dt>
+                        <dd>Contagem — Minas Gerais</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="section">
+                <h2>Redes sociais</h2>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/gregorioou/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://x.com/gregoriooou" target="_blank" rel="noopener">Twitter / X</a>
+                    <a href="https://www.linkedin.com/in/cau%C3%A3-marcos-78650a284/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2024–2026 Cauã Gregório <span class="mono">// feito com html &amp; css</span></p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('nav-toggle');
+        const nav = document.getElementById('site-nav');
+        toggle.addEventListener('click', () => {
+            const isOpen = nav.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+</body>
+</html>

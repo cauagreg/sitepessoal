@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos — Cauã Gregório</title>
+    <meta name="description" content="Projetos de Cauã Gregório, desenvolvedor web.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">cauã<span class="accent">.</span>gregório</a>
+            <nav class="site-nav" id="site-nav">
+                <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">menu</button>
+                <ul>
+                    <li><a href="index.html">início</a></li>
+                    <li><a href="curriculo.html">currículo</a></li>
+                    <li><a href="projetos.html" aria-current="page">projetos</a></li>
+                    <li><a href="contato.html">contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <p class="eyebrow">projetos</p>
+                <h1>O que venho construindo</h1>
+                <p>Esta página está em construção — novos projetos entram aqui conforme eu for terminando.</p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="thumb" role="img" aria-label="Prévia deste site pessoal"></div>
+                    <div class="project-card-body">
+                        <h3>Este site pessoal</h3>
+                        <p>Meu primeiro projeto: um site pessoal com HTML e CSS puros, construído do zero para reunir currículo, projetos e contato.</p>
+                        <div class="tag-list">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card placeholder">
+                    <div class="project-card-body">
+                        <h3>próximo projeto</h3>
+                    </div>
+                </article>
+
+                <article class="project-card placeholder">
+                    <div class="project-card-body">
+                        <h3>próximo projeto</h3>
+                    </div>
+                </article>
+            </div>
+
+            <div class="bonus-note">
+                <p class="eyebrow">bônus</p>
+                <p>cachorro_doido_achando_que_e_pedreiro</p>
+                <video controls>
+                    <source src="assets/cachorro_doido_achando_que_e_pedreiro.mp4" type="video/mp4">
+                    Seu navegador não suporta o elemento de vídeo.
+                </video>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2024 Cauã Gregório <span class="mono">// feito com html &amp; css</span></p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('nav-toggle');
+        const nav = document.getElementById('site-nav');
+        toggle.addEventListener('click', () => {
+            const isOpen = nav.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+</body>
+</html>
